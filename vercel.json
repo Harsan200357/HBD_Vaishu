@@ -1,0 +1,13 @@
+{
+  "headers": [
+    {
+      "source": "/assets/music/(.*)\\.mpeg",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "audio/mpeg"
+        }
+      ]
+    }
+  ]
+}
